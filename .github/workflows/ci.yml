@@ -1,4 +1,4 @@
-# Continuous Integration: lint and build on every push / PR to main
+# Continuous Integration: lint, test and build on every push / PR to main
 name: CI
 
 on:
@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    name: Lint & Build
+    name: Lint, Test & Build
     runs-on: ubuntu-latest
 
     steps:
@@ -27,6 +27,9 @@ jobs:
 
       - name: Run ESLint
         run: npm run lint
+
+      - name: Run unit tests
+        run: npm test
 
       - name: Build production bundle
         run: npm run build

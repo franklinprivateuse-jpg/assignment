@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Frontend test suite — Vitest + React Testing Library + jsdom; 23 tests covering `isBackendDown` utility, `useTheme` (toggle/persist/apply), `useChat` (load/send/clear/error), `usePosts` and `usePost` (fetch/error/loading) hooks with mocked `fetch`; `npm test` script added
 - GSAP entrance animations on the Home page — hero section fade-in/slide-up and feature cards stagger animation via a reusable `useGsapFadeIn` hook
 - Route-level lazy loading — all 12 page components are now `React.lazy`-loaded with a `Suspense` fallback, splitting each page into its own bundle chunk
 - Keyword search on the Blog page — search box filters posts by title and excerpt (case-insensitive, client-side)
